@@ -1,8 +1,8 @@
-# NLP Today — French NLP Exercise Collection
+# French NLP from tokens to syntax
 
-My worked exercises from the **NLP Today** course (M1, Université Paris-Saclay): a hands-on tour of French NLP — from lemmatization to Byte-Pair Encoding, constituency parsing, named-entity recognition, and word embeddings.
+How does the choice of token affect a language pipeline? These French examples follow words through lemmatization, byte-pair encoding, parsing, entity recognition and vector representations.
 
-## Highlights
+## What’s inside
 
 - **French Lemmatizer** (`Part_1_French_Lemmatizer_Ran_Lu.ipynb`) — rule-based lemmatization for French.
 - **BPE** (`Part_2_BPE_Ran_Lu.ipynb`) — Byte-Pair Encoding tokenization from scratch.
