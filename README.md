@@ -1,6 +1,16 @@
-# French NLP from tokens to syntax
+# French Tokenization and Parsing
 
 How does the choice of token affect a language pipeline? These French examples follow words through lemmatization, byte-pair encoding, parsing, entity recognition and vector representations.
+
+[Trace the BPE merges](Part_2_BPE_Ran_Lu.ipynb) · [Project index](https://github.com/lllllllllLLLLLR/lllllllllLLLLLR#projects-by-research-area) · October 2026 GitHub archive
+
+![BPE training → Symbol sequence → Count pairs → Merge top pair → Repeat](docs/figures/method.svg)
+
+## What to check
+
+A frequent byte-pair merge can cross a morphological boundary. Inspect intermediate merges alongside a linguistic analysis of the same word.
+
+Run the linked BPE notebook in order and inspect the first merged pair before moving on to parsing.
 
 ## What’s inside
 
@@ -33,3 +43,5 @@ jupyter notebook
 ## Notes
 
 - Corpus data (UD French GSD, QUAERO) and model weights are **not** included in this repo (see `.gitignore`).
+
+For the full embedding comparison, see [French medical NER](https://github.com/lllllllllLLLLLR/french-medical-ner).
